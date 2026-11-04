@@ -655,3 +655,86 @@ for x, y in zip(pets, age):
 numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 squares = [num * num for num in numbers if num > 5]
 print(squares)
+
+#%% 
+#Functions
+#Instead of having to write the logic 
+#we need to use multiple times, we write
+#it once and call it to reuse that block of code.
+def square(number):
+    return number ** 2
+print(square(4))
+print(square(7))
+
+#%%
+def add(a, b):
+    return a+b
+
+result = add(3,4)
+print(result)
+
+#%%
+def multiply(a, b):
+    return a*b
+
+a = int(input("First number: "))
+b = int(input("Second number: "))
+
+print((multiply(a, b)) + 2)
+
+#%%
+#The function only uses the default only if
+#you don't supply an argument. 
+def greet(name = "Mckzne"):
+    print('Hello, ', name)
+
+greet()
+greet("Peppy")
+
+#%%
+#Positional vs Keyword arguments
+def describe(name, age):
+    print(name, "is", age, "years old")
+
+describe(age=21, name="Mihika")
+
+def descr(nam, ag):
+    print(nam, ag)
+descr("Peppy", ag=0.5)
+#Note: "Peppy" is positional so it fills the parameter nam.
+
+#%%
+def calculate_total(price, qty, discount = 0):
+    return price * qty - discount
+
+print(calculate_total(price = 100, qty = 3, discount = 20))
+
+#%%
+def test():
+    return 10
+    return 20
+test()
+#A function stops executing
+#when it reaches the first
+#return
+
+#%%
+def add_tax(price, tax=0.1):
+    return price + price * tax
+
+print(add_tax(100))
+print(add_tax(100, tax=0.2))
+
+#%%
+def power(base, exponent = 2):
+    return base ** exponent
+
+print(power(base = 5))
+print(power(base = 2, exponent = 3))
+
+#%%
+def square(number):
+    print(number * number)
+
+result = square(4)
+print(result)
