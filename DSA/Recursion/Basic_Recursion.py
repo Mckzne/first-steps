@@ -53,9 +53,9 @@ back_num(num, i)
 end = int(input("Enter end num: "))
 start = int(input("Enter start num: "))
 def backnum(start, end):
-    if start > end:
+    if start < 1:
         return
-    backnum(start + 1, end)
+    backnum(start-1, end) 
     print(start)
 
-backnum(start, end)
+backnum(end, end)
