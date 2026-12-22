@@ -50,12 +50,11 @@ back_num(num, i)
 
 #%%
 #5. Print numbers from 1 to N using Backtracking
-end = int(input("Enter end num: "))
-start = int(input("Enter start num: "))
-def backnum(start, end):
-    if start < 1:
+num = int(input("Enter num: "))
+i = 1
+def printnum(num, i):
+    if num < i:
         return
-    backnum(start-1, end) 
-    print(start)
-
-backnum(end, end)
+    printnum(num-1, i)
+    print(num)
+printnum(num, i)
