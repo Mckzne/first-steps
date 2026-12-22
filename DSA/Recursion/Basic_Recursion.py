@@ -58,3 +58,28 @@ def printnum(num, i):
     printnum(num-1, i)
     print(num)
 printnum(num, i)
+
+#%%
+#Parameterised Recursion
+#6. Print the sum of numbers from 1 to n
+n = int(input("Enter num"))
+i = 1
+sum = 0
+def total(n, sum, i):
+    if i>n:
+        print(sum)
+        return
+    total(n,sum + i, i+1)
+
+total(n, sum, i)
+#%%
+#7. Print the sum of even numbers from 1 to n
+n = int(input("Enter num"))
+i = 0
+sum = 0
+def total_even(n, i, sum):
+    if i>n:
+        print(sum)
+        return
+    total_even(n, i+2, sum+i)
+total_even(n, i, sum)
